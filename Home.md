@@ -12,5 +12,5 @@ Self hosted Slack app for daily standups.
 ## Documentation
 
 - [Deployment](https://github.com/vipul-sharma20/slack-standup/wiki/Deployment)
-- [Installation]()
+- [Installation on Slack](https://github.com/vipul-sharma20/slack-standup/wiki/Installation)
 - [Usage]()
