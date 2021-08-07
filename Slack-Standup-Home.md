@@ -1,5 +1,3 @@
-# slack-standup
-
 Self hosted Slack app for daily standups.
 
 ## Features
