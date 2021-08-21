@@ -2,6 +2,7 @@
 - [Deployment](./deployment)
     - [Docker](./deployment#docker)
     - [Kubernetes](./deployment#kubernetes)
+    - [Manual](./deployment#manual)
 - [Installation on Slack](./installation)
     - [App Manifest](./installation#using-app-manifest)
     - [Manual](./installation#manual)
