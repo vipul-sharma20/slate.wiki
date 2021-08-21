@@ -20,3 +20,7 @@ Make sure to update the following environment variables in [`docker-compose.yml`
 ## Kubernetes
 
 TODO
+
+## Manual
+
+Check the [development doc](./development) if you want to manually setup the standup bot or looking for development. 
