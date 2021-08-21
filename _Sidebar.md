@@ -1,7 +1,7 @@
 - [Home](./Home)
 - [Deployment](./deployment)
     - [Docker](./deployment#docker)
-    - [Kubernetes](./deployment#kubernetes)
+    - [Kubernetes (Helm)](./deployment#kubernetes)
     - [Manual](./deployment#manual)
 - [Installation on Slack](./installation)
     - [App Manifest](./installation#using-app-manifest)
