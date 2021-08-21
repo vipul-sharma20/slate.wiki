@@ -1,4 +1,6 @@
 - [Home](./Home)
 - [Deployment](./Deployment)
+    - [Docker](./Docker)
+    - [Kubernetes](./Kubernetes)
 - [Installation on Slack](./Installation)
 - [Development](./Development)
