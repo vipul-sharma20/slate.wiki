@@ -1,6 +1,6 @@
 - [Home](./Home)
 - [Deployment](./Deployment)
-    - [Docker](./Docker)
-    - [Kubernetes](./Kubernetes)
+    - [Docker](./deployment#docker)
+    - [Kubernetes](./deployment#kubernetes)
 - [Installation on Slack](./Installation)
 - [Development](./Development)
