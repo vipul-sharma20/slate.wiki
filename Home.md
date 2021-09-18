@@ -15,6 +15,11 @@ Self hosted Slack app for daily standups.
 <p align="center"><img src="https://i.imgur.com/Nf5c9ba.png" width="500px"/></p>
 <p align="center">Triggered by: <i>/standup configure <b>team-name</b></i></p>
 
+---
+
+<p align="center">Standup submission dialog box</p>
+<p align="center"><img src="https://i.imgur.com/mddlZb4.png" width="500px"/></p>
+
 ## Documentation
 
 - [Deployment](https://github.com/vipul-sharma20/slack-standup/wiki/Deployment)
