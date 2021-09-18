@@ -9,6 +9,12 @@ Self hosted Slack app for daily standups.
   channels for different teams.
 - CRUD APIs to manage standups, submissions, users, teams etc.
 
+## Screenshots
+
+<p align="center">Standup configuration dialog box (new/existing)</p>
+<p align="center"><img src="https://i.imgur.com/Nf5c9ba.png" width="500px"/></p>
+<p align="center">Triggered by: <i>/standup configure <b>team-name</b></i></p>
+
 ## Documentation
 
 - [Deployment](https://github.com/vipul-sharma20/slack-standup/wiki/Deployment)
