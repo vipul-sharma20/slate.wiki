@@ -1,3 +1,5 @@
+Note: This wiki is deprecated. Visit: https://vipul-sharma20.github.io/slate/
+
 Self hosted Slack app for daily standups.
 
 ## Features
